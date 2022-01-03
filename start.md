@@ -64,3 +64,9 @@ Use 'docker scan' to run Snyk tests against images to find vulnerabilities and l
  ⠿ Container elk-logstash-1       Started                                                                                                                                       1.6s
  ⠿ Container elk-kibana-1         Started                                                                                                                                       1.6s
 ```
+
+> http://localhost:5601/
+```
+elastic
+changeme
+```
